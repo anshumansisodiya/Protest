@@ -1,0 +1,12 @@
+PublicOpinion/
+│
+├── index.html
+├── styles.css
+├── script.js
+├── about.html
+├── privacy.html
+├── terms.html
+├── assets/
+│   ├── logo.png
+│   └── hero.jpg
+└── README.md

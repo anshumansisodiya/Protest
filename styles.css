@@ -1,0 +1,101 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#f4f6fb;
+color:#222;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 50px;
+background:#1b1b2f;
+color:white;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+header{
+padding:100px 30px;
+text-align:center;
+background:linear-gradient(135deg,#2563eb,#3b82f6);
+color:white;
+}
+
+header h1{
+font-size:60px;
+}
+
+header p{
+margin:20px auto;
+max-width:700px;
+}
+
+button{
+padding:14px 30px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+background:white;
+color:#2563eb;
+font-weight:bold;
+}
+
+.form{
+max-width:800px;
+margin:40px auto;
+padding:25px;
+background:white;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+input,select,textarea{
+width:100%;
+padding:15px;
+margin:12px 0;
+border-radius:8px;
+border:1px solid #ddd;
+}
+
+textarea{
+height:160px;
+}
+
+#feed{
+max-width:900px;
+margin:40px auto;
+}
+
+.card{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+
+.like{
+margin-top:15px;
+display:flex;
+gap:10px;
+}
+
+.like button{
+background:#2563eb;
+color:white;
+}
